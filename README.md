@@ -34,7 +34,7 @@ State-of-the-art commercial models you access via web app or API.
 - [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) 💲🆓 — ByteDance's narrative-driven model, now with 30-second single-pass generation (up from 15s in 2.0) and multi-round extension that keeps characters and environments consistent. Takes up to 30 images, 10 videos, and 10 audio references per prompt, adds clay-render (pose, motion path, camera angle), motion, and creative references, and supports timestamp-level, green-screen/background-replacement, camera-perspective, and reference-based editing. Available on [Dreamina](https://dreamina.capcut.com/) (international) and via API on [BytePlus ModelArk](https://www.byteplus.com/en/product/seedance); Seedance 2.0 remains available on both.
 - [Google Veo 3.1](https://deepmind.google/models/veo/) 💲 — Generates 48kHz synchronized dialogue, ambient sound, and music as part of the same diffusion pass. Usable through [Google Flow](https://labs.google/flow) and the Gemini app.
 - [Runway Gen-4.5](https://runwayml.com/) 💲🆓 — The most precise control surface for directors: motion brushes, scene consistency, and the GWM-1 world model.
-- [Kling 3.0](https://klingai.com/) 💲🆓 — Strong native audio and lip-sync across multiple languages, with a shared audio timeline across multi-shot sequences.
+- [Kling 4.0](https://kling.ai/dev/model-release/kling-4) 💲🆓 — Supports up to 30-second video generation, multi-keyframe and Omni references, stereo audio, lip-sync, and 4K/10-bit HDR output.
 - [Luma Ray3](https://lumalabs.ai/dream-machine) 💲🆓 — The first AI video model with native 16-bit HDR output. Part of Dream Machine.
 - [MiniMax Hailuo](https://hailuoai.video/) 💲🆓 — The 2026 value pick: quality between Pika and Runway at noticeably lower pricing.
 - [Pika](https://pika.art/) 💲🆓 — Fast and accessible, great for short-form creative iteration and effects.
@@ -60,6 +60,8 @@ Image models used to build start frames and reference images for image-to-video 
 ## Tools & platforms
 
 Run, chain, and deploy the models above.
+
+- [Kling MCP & CLI](https://kling.ai/app/mcp/guide) 💲 — Connect supported AI assistants through OAuth using the Global `https://kling.ai/mcp/plugin` or China `https://klingai.com/mcp/plugin` endpoint, or use the official regional CLI; generation uses credits in the matching account.
 
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) 🔓 — Node-based workflow UI; the de facto home for open-source video pipelines (Wan, Hunyuan, LTX, and more). See also [comfy.org](https://www.comfy.org/).
 - [Wan2GP](https://github.com/deepbeepmeep/Wan2GP) 🔓 — "AI video for the GPU-poor" — runs Wan 2.1/2.2, Hunyuan, and LTX on low-VRAM GPUs.
