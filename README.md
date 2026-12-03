@@ -66,6 +66,7 @@ Run, chain, and deploy the models above.
 - [fal.ai](https://fal.ai/) 💲 — Low-latency generative-media API hosting most major video models, including Seedance.
 - [Replicate](https://replicate.com/) 💲 — Run thousands of models (many video) via a simple API, no GPU management.
 - [Hugging Face](https://huggingface.co/models?pipeline_tag=text-to-video) 🔓🆓 — Weights, demos, and Spaces for nearly every open video model.
+- [live-face-swap.net](https://live-face-swap.net/) 💲 — Browser workspace for using a reference face on a live webcam feed or an uploaded clip; the local camera preview is free.
 
 ## Prompting tools & guides
 
